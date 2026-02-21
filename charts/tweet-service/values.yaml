@@ -1,0 +1,16 @@
+image:
+  repository: myrepo/tweet-service
+  tag: "latest"
+
+serviceAccount:
+  name: null
+
+resources: {}
+
+livenessProbe: {}
+readinessProbe: {}
+
+# env variables (list of {name,value})
+env: []
+
+ingress: {}

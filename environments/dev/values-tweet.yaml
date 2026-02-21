@@ -1,0 +1,8 @@
+replicaCount: 1
+image:
+  repository: myrepo/tweet-service
+  tag: dev-0.1.0
+
+env:
+  - name: ENV
+    value: dev

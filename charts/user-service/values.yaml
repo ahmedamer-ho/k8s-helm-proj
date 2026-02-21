@@ -1,0 +1,15 @@
+image:
+  repository: myrepo/user-service
+  tag: "latest"
+
+serviceAccount:
+  name: null
+
+resources: {}
+
+livenessProbe: {}
+readinessProbe: {}
+
+env: []
+
+ingress: {}
