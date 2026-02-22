@@ -1,0 +1,8 @@
+image:
+  repository: nats
+  tag: "2.9.0"
+
+serviceAccount:
+  name: null
+
+resources: {}
